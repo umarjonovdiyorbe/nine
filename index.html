@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Video + QR Code</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- QR Code kutubxonasi -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .box {
+            width: 100%;
+            max-width: 420px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+
+        #qrcode {
+            background: white;
+            padding: 10px;
+            display: inline-block;
+            border-radius: 10px;
+        }
+
+        p {
+            font-size: 14px;
+            opacity: 0.8;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <!-- VIDEO -->
+    <video controls>
+        <source src="./IMG_5862.mp4" type="video/mp4">
+        Brauzering video ocholmaydi.
+    </video>
+
+
+
+</div>
+
+<script>
+
+    new QRCode(document.getElementById("qrcode"), {
+        text: videoLink,
+        width: 180,
+        height: 180
+    });
+</script>
+
+</body>
+</html>
